@@ -15,4 +15,4 @@ A simple To-Do List application built using HTML, CSS, and JavaScript.
 
 ## Note
 This project is created for learning and educational purposes.
-GitHub Repository: https://github.com/SanviK05/todo-list-app
+GitHub Repository: https://github.com/SanviK05/To-do-list-app
